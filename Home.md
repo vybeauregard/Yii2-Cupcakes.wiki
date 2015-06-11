@@ -4,5 +4,4 @@ These pages are auxiliary walkthroughs for the [Yii2-Cupcakes](http://vybeaurega
 
 * [Configuring your environment](Configuring-your-environment)
 * [Gii](Gii)
-* [SQLite] (SQLite)
-
+* [Some notes on using SQLite] (SQLite)
