@@ -8,7 +8,7 @@ Select cupcakes and Gii will also name your class `Cupcakes` automatically.
 
 If you want to change any of the other fields, you may. There are helpful info tooltips for each form. For our cupcake project, just accept the remaining defaults and click `Preview`.
 
-![Preview the model](https://cloud.githubusercontent.com/assets/9206386/8110315/850d67fe-1029-11e5-8089-e1e7a4e3b818.png)
+![Preview the model](https://cloud.githubusercontent.com/assets/9206386/8110438/48c7a04c-102a-11e5-9447-bb2462b02561.png)
 No model has been created yet, but you can click on the proposed file name to view what Gii has generated.  This is particularly handy if you are regenerating the model and have customized a previous version of the model. In that case, you will be able to view the file diffs before confirming and overwriting the model.
 
 Because we are creating a new file, just click `Generate` and it will be placed in your models folder.
