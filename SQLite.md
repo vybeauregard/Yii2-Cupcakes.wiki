@@ -7,3 +7,6 @@
  * [Foreign Keys](https://www.sqlite.org/foreignkeys.html)
 
 For additional information on SQLite features and syntax, [browse their website](https://www.sqlite.org/docs.html), which incidentally is running SQLite in their technology stack.
+
+* [return home](../wiki)
+* [Tutorial](http://vybeauregard.github.io/Yii2-Cupcakes)
