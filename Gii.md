@@ -1,5 +1,5 @@
 * [Wiki home](../wiki)
-* [Tutorial](http://vybeauregard.github.io/Yii2-Cupcakes)
+* [Tutorial](http://vybeauregard.github.io/Yii2-Cupcakes#models)
 
 We're going to quickly create a Cupcakes class in Gii.
 
@@ -19,4 +19,4 @@ Because we are creating a new file, just click `Generate` and it will be placed 
 Gii will generate many other helpful classes as well, but for now all we need is a model.
 
 * [Return to Wiki](../wiki)
-* [Return to tutorial](http://vybeauregard.github.io/Yii2-Cupcakes)
+* [Return to tutorial](http://vybeauregard.github.io/Yii2-Cupcakes#models)
