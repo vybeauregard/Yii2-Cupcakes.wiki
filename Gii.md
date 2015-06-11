@@ -11,4 +11,9 @@ If you want to change any of the other fields, you may. There are helpful info t
 ![Preview the model](https://cloud.githubusercontent.com/assets/9206386/8110438/48c7a04c-102a-11e5-9447-bb2462b02561.png)
 No model has been created yet, but you can click on the proposed file name to view what Gii has generated.  This is particularly handy if you are regenerating the model and have customized a previous version of the model. In that case, you will be able to view the file diffs before confirming and overwriting the model.
 
-Because we are creating a new file, just click `Generate` and it will be placed in your models folder.
+Because we are creating a new file, just click `Generate` and it will be placed in your `models` folder.
+
+Gii will generate many other helpful classes as well, but for now all we need is a model.
+
+* [Return to Wiki](../wiki)
+* [Return to tutorial](http://vybeauregard.github.io/Yii2-Cupcakes)
