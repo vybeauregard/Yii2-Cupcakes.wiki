@@ -8,5 +8,5 @@
 
 For additional information on SQLite features and syntax, [browse their website](https://www.sqlite.org/docs.html), which incidentally is running SQLite in their technology stack.
 
-* [return home](../wiki)
-* [Tutorial](http://vybeauregard.github.io/Yii2-Cupcakes)
+* [return to home](../wiki)
+* [return to tutorial](http://vybeauregard.github.io/Yii2-Cupcakes)
