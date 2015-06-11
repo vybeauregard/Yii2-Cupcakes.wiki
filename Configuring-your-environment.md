@@ -1,3 +1,3 @@
 #Configuring your environment
 
-_[wiki home](../)_
+_[wiki home](../wiki)_
