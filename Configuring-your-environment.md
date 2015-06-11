@@ -7,4 +7,4 @@ You will need the following things to get `Cupcakes` running in your development
 * Git
 * Composer
 
-First, clone this repository to your target box with `git clone `
+First, clone this repository to your target box with `git clone https://github.com/vybeauregard/Yii2-Cupcakes.git`
