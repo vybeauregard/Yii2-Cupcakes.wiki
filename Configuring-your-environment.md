@@ -4,7 +4,9 @@ _[wiki home](../wiki)_
 
 You will need the following things to get `Cupcakes` running in your development environment:
 * PHP
-* Git
-* Composer
+* [Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+* [Composer](https://getcomposer.org/doc/00-intro.md) _(installed globally)_
 
 First, clone this repository to your target box with `git clone https://github.com/vybeauregard/Yii2-Cupcakes.git`
+
+Go into the `Yii2-Cupcakes` directory and run `composer install`. This will load up all of the project's dependencies.
